@@ -220,7 +220,7 @@ export const AgentTool = buildTool({ ... })
 ## 📞 联系方式
 
 - **GitHub Issues**: https://github.com/cedric448/claude-code-src-20260401/issues
-- **官方文档**: https://www.codebuddy.cn/docs
+- **Claude API 文档**: https://docs.anthropic.com/
 - **社区讨论**: 欢迎在 Issue 中讨论技术问题
 
 ---

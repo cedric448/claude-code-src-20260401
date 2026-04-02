@@ -1,6 +1,6 @@
 # Claude Code - 源码分析 (2026-04-01)
 
-> 这是 Claude Code (CodeBuddy) CLI 工具的完整 TypeScript/React 源码镜像，用于学习和研究目的。
+> 这是 Claude Code CLI 工具的完整 TypeScript/React 源码镜像，用于学习和研究目的。
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg)](https://www.typescriptlang.org/)
@@ -19,7 +19,7 @@
 
 ## 🎯 项目概述
 
-Claude Code 是一款基于 AI 的全流程智能编程工具，由腾讯云推出。本仓库包含其 CLI 工具的完整源码实现，展示了如何构建一个现代化的 AI 辅助编程工具。
+Claude Code 是一款基于 AI 的全流程智能编程工具。本仓库包含其 CLI 工具的完整源码实现，展示了如何构建一个现代化的 AI 辅助编程工具。
 
 ### 核心特性
 
@@ -497,9 +497,8 @@ export interface Tool {
 
 ## 📖 相关资源
 
-- **官方文档**: https://www.codebuddy.cn/docs
-- **官方仓库**: https://cnb.cool/codebuddy/codebuddy-code
-- **腾讯云**: https://cloud.tencent.com/
+- **官方仓库**: https://github.com/anthropics/anthropic-sdk-typescript
+- **Claude API 文档**: https://docs.anthropic.com/
 
 ## 📄 许可证
 
